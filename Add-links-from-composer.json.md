@@ -17,16 +17,16 @@ DTRT Admin Toolbar Links can automatically import links from a theme's `composer
 1. Add a `support` section to the generated file:
   ```
     "support": {
-        "issues": "https://bitbucket.org/username/wpdtrt-themename/issues",
-        "source": "https://bitbucket.org/username/wpdtrt-themename",
-        "wiki": "https://bitbucket.org/username/wpdtrt-themename/wiki"
+        "issues": "https://bitbucket.org/username/themename/issues",
+        "source": "https://bitbucket.org/username/themename",
+        "wiki": "https://bitbucket.org/username/themename/wiki"
     },
   ```
   or
   ```
     "support": {
-        "issues": "https://github.com/username/wpdtrt-themename/issues",
-        "source": "https://github.com/username/wpdtrt-themename",
-        "wiki": "https://github.com/username/wpdtrt-themename/wiki"
+        "issues": "https://github.com/username/themename/issues",
+        "source": "https://github.com/username/themename",
+        "wiki": "https://github.com/username/themename/wiki"
     },
   ```
