@@ -8,8 +8,9 @@ DTRT Admin Toolbar Links can automatically import links from a theme's `composer
 
 ### Setup
 
-1. Generate a `composer.json`: `php composer.phar init`
-2. Add a `support` section to the generated file:
+1. [Install Composer](https://getcomposer.org/download/)
+1. Generate a `composer.json`: `composer init`
+1. Add a `support` section to the generated file:
   ```
     "support": {
         "issues": "https://bitbucket.org/authorname/wpdtrt-themename/issues",
