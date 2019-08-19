@@ -9,7 +9,7 @@ DTRT Admin Toolbar Links can automatically import links from a theme's `composer
 ### Setup
 
 1. [Install Composer](https://getcomposer.org/download/)
-1. Generate a `composer.json`:
+1. Generate a `composer.json` file:
   ```
   composer init
   ```
