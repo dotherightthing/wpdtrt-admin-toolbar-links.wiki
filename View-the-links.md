@@ -8,4 +8,4 @@ Links appear in the top toolbar, under the menu item *Theme links*.
 
 ### Screenshot
 
-![](https://github.com/dotherightthing/wpdtrt-gallery/blob/master/images/test1.jpg)
+![Screenshot](https://github.com/dotherightthing/wpdtrt-admin-toolbar-links/blob/development/images/screenshot-1.png)
