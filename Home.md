@@ -1,1 +1,1 @@
-Welcome to the wpdtrt-admin-toolbar-links wiki!
+Welcome to the wiki for DTRT Admin Toolbar Links.
